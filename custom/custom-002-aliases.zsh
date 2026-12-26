@@ -13,3 +13,6 @@ alias lll=lazygit
 
 alias nf='nvim $(fzf --height 40%)'
 alias n=nvim
+
+alias claudes='claude --model sonnet --effort medium'
+alias claudeo='claude --model opus --effort medium'
